@@ -12,3 +12,5 @@
 
 ## Mitbringen
 - Picknickdecke
+- Gläser
+- Teller
